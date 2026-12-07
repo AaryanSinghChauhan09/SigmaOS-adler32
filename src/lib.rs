@@ -3,8 +3,6 @@
 //! Provides Adler-32 checksum calculation for data integrity verification,
 //! supporting incremental updates and various data formats.
 
-use std::collections::HashMap;
-
 /// Adler-32 checksum state
 #[derive(Debug, Clone)]
 pub struct Adler32State {
@@ -331,7 +329,7 @@ mod tests {
     fn test_adler32_reset() {
         let mut state = Adler32State::new();
         state.update(b"hello");
-        let checksum1 = state.checksum();
+        let _checksum1 = state.checksum();
 
         state.reset();
         assert_eq!(state.checksum(), 1);
@@ -375,7 +373,7 @@ mod tests {
     fn test_calculator_verify_hex() {
         let mut calculator = Adler32Calculator::new();
         let data = b"hello world";
-        let checksum = calculator.calculate(data);
+        let _checksum = calculator.calculate(data);
         let checksum_hex = calculator.get_checksum_hex();
 
         assert!(calculator.verify_hex(data, &checksum_hex));
