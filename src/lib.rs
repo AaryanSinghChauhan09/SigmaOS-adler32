@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-adler32 — comprehensive Adler-32 checksum component.
 //!
 //! Provides Adler-32 checksum calculation for data integrity verification,

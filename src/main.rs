@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! adler32 — Adler-32 checksum tool for SigmaOS.
 //!
 //! Usage:
