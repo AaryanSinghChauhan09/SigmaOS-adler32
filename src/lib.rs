@@ -158,7 +158,7 @@ impl Adler32Calculator {
         let record = ChecksumRecord {
             timestamp: std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
-                .unwrap()
+                .unwrap_or_default()
                 .as_secs(),
             data_size,
             checksum,
