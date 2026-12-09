@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-adler32
-- **Description:** This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adler32.
+- **Description:** Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
 - **Implementation:** Rust crate — 2 source file(s), ~620 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** docs: update COMPONENT.toml description to match implementation (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
