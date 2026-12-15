@@ -44,9 +44,16 @@ fn checksum_stdin() -> io::Result<u32> {
     Ok(state.checksum())
 }
 
+const USAGE: &str = "usage: adler32 <file>... | --stdin | -c <file> <hex> | --verify <sumfile>";
+
 fn usage() -> ! {
-    eprintln!("usage: adler32 <file>... | --stdin | -c <file> <hex> | --verify <sumfile>");
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -136,7 +143,7 @@ fn main() -> ExitCode {
                 ExitCode::FAILURE
             }
         }
-        "--help" | "-h" => usage(),
+        "--help" | "-h" => help(),
         _ => {
             let mut calc = Adler32Calculator::new();
             let mut failed = false;
