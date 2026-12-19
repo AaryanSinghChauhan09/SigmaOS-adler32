@@ -1,6 +1,6 @@
 ---
 name: sigmaos-adler32-maintenance
-description: Maintain SigmaOS-adler32 (system): Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
+description: "Maintain SigmaOS-adler32 (system): Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats."
 ---
 
 # SigmaOS-adler32 Maintenance & Parity Skill
