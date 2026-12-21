@@ -4,7 +4,7 @@ This repository is currently a minimal no_std component identity scaffold. Its l
 
 ## Overview
 
-`SigmaOS-adler32` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-adler32` — Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
