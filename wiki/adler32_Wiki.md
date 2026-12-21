@@ -4,7 +4,7 @@ Provides Adler-32 checksum calculation for data integrity verification, supporti
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-adler32`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
