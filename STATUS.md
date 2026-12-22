@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adler32.
+- **Description:** Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-adler32` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
