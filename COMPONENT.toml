@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
