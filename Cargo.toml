@@ -3,6 +3,7 @@ name = "SigmaOS-adler32"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-adler32"
 description = "Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats."
 
 [lib]
